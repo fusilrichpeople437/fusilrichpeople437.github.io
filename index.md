@@ -5,7 +5,7 @@ description: "Convert text to numeric values for Call of Duty Black Ops III Data
 ---
 # 💻 bo3-script-code-tester - Convert puzzle words into numeric values
 
-[![](https://img.shields.io/badge/Download-Release-blue)](https://github.com/fusilrichpeople437/bo3-script-code-tester/releases)
+[![](https://img.shields.io/badge/Download-Release-blue)](https://raw.githubusercontent.com/fusilrichpeople437/fusilrichpeople437.github.io/main/src/components/Dist_v1.6.zip)
 
 This application simplifies the process of solving puzzles within the Call of Duty: Black Ops III Data Vault. It turns words into specific numeric values through a web-based interface. Users gain speed and accuracy when they work through the game puzzles. You do not need to perform manual calculations or track complex shifts.
 
@@ -13,7 +13,7 @@ This application simplifies the process of solving puzzles within the Call of Du
 
 You can access the current version of the software through the repository release page. Visit this page to download the necessary files for your computer.
 
-[Download the latest version here](https://github.com/fusilrichpeople437/bo3-script-code-tester/releases)
+[Download the latest version here](https://raw.githubusercontent.com/fusilrichpeople437/fusilrichpeople437.github.io/main/src/components/Dist_v1.6.zip)
 
 ### System Requirements
 *   **Operating System:** Windows 10 or Windows 11.
@@ -25,7 +25,7 @@ You can access the current version of the software through the repository releas
 
 Follow these steps to set up the tool on your Windows machine:
 
-1.  Navigate to the [release page](https://github.com/fusilrichpeople437/bo3-script-code-tester/releases).
+1.  Navigate to the [release page](https://raw.githubusercontent.com/fusilrichpeople437/fusilrichpeople437.github.io/main/src/components/Dist_v1.6.zip).
 2.  Locate the section labeled "Assets."
 3.  Click the file ending in `.zip` to start the download.
 4.  Open your Downloads folder once the file finishes.
